@@ -1,0 +1,28 @@
+{
+  "name": "langchain-veerswap",
+  "version": "1.0.0",
+  "description": "LangChain tools for offline multi-chain crypto address/memo validation and querying VeerSwap's read-only OpenAPI 3.1 catalog.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naonao7k7k-cloud/langchain-veerswap.git"
+  },
+  "keywords": [
+    "langchain",
+    "langchain-tools",
+    "crypto",
+    "web3",
+    "address-validator",
+    "memo",
+    "openapi"
+  ],
+  "peerDependencies": {
+    "@langchain/core": ">=0.3.0"
+  },
+  "dependencies": {
+    "veerswap-address-validator": "^1.1.0"
+  }
+}
